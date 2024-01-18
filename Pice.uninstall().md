@@ -35,6 +35,8 @@ uninstalls a given npm package
 > - *?args* `Object`<br>
 > arguments for the package<br>
 > possible arguments:
+>> - *sync* `Boolean`: if it'll run the command synchronously or not (dominant over async)
+>> - *async* `Boolean`: if it'll run the command asynchronously or not
 >> - *global* `Boolean`: if it should run globally or not
 >> - *noSave* `Boolean`: if it should prevent removing from dependencies ( --no-save )
 >> - *save* `Boolean`: if it should remove from dependencies ( --save )
