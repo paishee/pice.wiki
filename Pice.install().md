@@ -14,7 +14,7 @@ type: `Function`
 
 </td><td>
 
-return: `PiceCommand`
+return type: `PiceCommand`
 
 </td>
 </tr>
