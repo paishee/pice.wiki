@@ -21,6 +21,8 @@ return: `PiceCommand`
 
 </table>
 
+<br>
+
 arguments:
 > - *?pkg* `String`<br>
 > name of the npm package you want to install<br>
