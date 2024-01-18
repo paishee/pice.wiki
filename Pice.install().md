@@ -3,7 +3,7 @@
 <tr>
 <td>
 
-# Info
+### Info
 
 ></td><td>installs a given npm package</td>
 </tr>
