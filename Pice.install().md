@@ -9,20 +9,17 @@ arguments:
 > - *?args* `Object`<br>
 > arguments for the package<br>
 > possible arguments:
->> - *dev* `Boolean`<br>
->> package will appear in your devDependencies ( --save-dev )
->>
->> - *prod* `Boolean`<br>
->> package will appear in your dependencies ( --save-prod )
->>
->> - *optional* `Boolean`<br>
->> package will appear in your optionalDependencies ( --save-optional )
->>
->> - *noSave* `Boolean`<br>
->> prevents saving to dependencies ( --no-save )
->>
->> - *exact* `Boolean`<br>
->> saved dependencies will be configured with an exact version ( --save-exact )
+>> - *version* `String`: version of the package
+>> - *tag* `String`: tag of the package
+>> - *sync* `Boolean`: if it'll run the command synchronously or not (dominant over async)
+>> - *async* `Boolean`: if it'll run the command asynchronously or not
+>> - *global* `Boolean`: if it should run globally or not
+>> - *dev* `Boolean`: if the package will appear in your devDependencies ( --save-dev )
+>> - *prod* `Boolean`: if the package will appear in your dependencies ( --save-prod )
+>> - *optional* `Boolean`: if the package will appear in your optionalDependencies ( --save-optional )
+>> - *noSave* `Boolean`: if it should prevent saving to dependencies ( --no-save )
+>> - *exact* `Boolean`: if saved dependencies will be configured with an exact version ( --save-exact )
+>> - *bundle* `Boolean`: if saved dependencies will also be added to your bundleDependencies ( --save-bundle )
 
 <br>
 
@@ -34,20 +31,6 @@ arguments:
 <td>
   
 ```js
-const fndt = require('fndt');
-
-
-function test(a, b="placeholder") {       
-    console.log(a, b);
-}
-
-
-let fd = fndt.fetch(test);
-
-
-fd.then((data) => {
-    console.log(data);
-});
 ```
 
 </td>
@@ -55,4 +38,4 @@ fd.then((data) => {
 </tr>
 </table>
 
-<br> <h1> [🢀 Back](https://github.com/paishee/fndt/wiki) </h1>
+<br> <h1> [🢀 Back](https://github.com/paishee/pice/wiki/Pice) </h1>
