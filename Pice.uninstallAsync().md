@@ -29,7 +29,7 @@ uninstalls a given npm package
 
 ### Arguments:
 > - *?pkg* `String`<br>
-> name of the npm package you want to install<br>
+> name of the npm package you want to uninstall<br>
 > can also put arguments in the name as well if you need to
 
 > - *?args* `Object`<br>
