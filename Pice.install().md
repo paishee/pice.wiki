@@ -2,9 +2,28 @@ installs a given npm package<br>
 type: `Function`
 
 arguments:
-> - *callback* `Function`<br>
-> callback for the listener<br>
-> fired off when the data finishes pending
+> - *?pkg* `String`<br>
+> name of the npm package you want to install<br>
+> can also put arguments in the name as well if you need to
+
+> - *?args* `Object`<br>
+> arguments for the package<br>
+> possible arguments:
+>> - *dev* `Boolean`<br>
+>> package will appear in your devDependencies ( --save-dev )
+>>
+>> - *prod* `Boolean`<br>
+>> package will appear in your dependencies ( --save-prod )
+>>
+>> - *optional* `Boolean`<br>
+>> package will appear in your optionalDependencies ( --save-optional )
+>>
+>> - *noSave* `Boolean`<br>
+>> prevents saving to dependencies ( --no-save )
+>>
+>> - *exact* `Boolean`<br>
+>> saved dependencies will be configured with an exact version ( --save-exact )
+
 <br>
 
 <table>
