@@ -29,10 +29,10 @@ runs a given npm command
 
 ### Arguments:
 > - *?cmd* `String`<br>
-> name command you want to run<br>
+> name of the npm command you want to run<br>
 
 > - *?args* `Object`<br>
-> arguments for the package<br>
+> arguments for the npm command<br>
 > possible arguments:
 >> - *sync* `Boolean`: if it'll run the command synchronously or not (dominant over async)
 >> - *async* `Boolean`: if it'll run the command asynchronously or not
