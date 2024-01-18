@@ -8,8 +8,8 @@
 > </tr> </td> </table>
 >
 >> <b><u> Methods </u></b>
->> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.install()) install </b>
->> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.installAsync()) installAsync </b>
+>> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.install()) install() </b>
+>> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.installAsync()) installAsync() </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.uninstall()) uninstall() </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.uninstallAsync()) uninstallAsync() </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.update()) update() </b>
