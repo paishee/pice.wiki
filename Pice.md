@@ -27,9 +27,7 @@ type: `AeplClass`
 ```js
 const pice = require('pice');
 
-pice.install("@stews/soup").then( (Soup) => {
-    console.log(Soup);
-});
+pice.install("@stews/soup")
 ```
 
 </td>
