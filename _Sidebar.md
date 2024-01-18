@@ -7,7 +7,7 @@
 >
 > </tr> </td> </table>
 >
->> <b> Methods </b>
+>> <b><u> Methods </u></b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.install()) install </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.installAsync()) installAsync </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.uninstall()) uninstall() </b>
@@ -27,12 +27,12 @@
 >
 > </tr> </td> </table>
 >
->> <b> Methods </b>
+>> <b><u> Methods </u></b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/PiceCommand.then()) then() </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/PiceCommand.finally()) finally() </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/PiceCommand.catch()) catch() </b>
 >
->> <b> Properties </b>
+>> <b><u> Properties </u></b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/PiceCommand.str) str </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/PiceCommand.pkg) pkg </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/PiceCommand.argsList) argsList </b>
