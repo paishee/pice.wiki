@@ -19,21 +19,19 @@ type: `AeplClass`
 
 <table>
 <tr>
-<td>JS</td><td>Output</td>
+<td>JS</td>
 </tr>
 <tr>
 <td>
   
 ```js
+const pice = require('pice');
+
+pice.install("@stews/soup").then( (Soup) => {
+    console.log(Soup);
+});
 ```
 
-</td>
-
-<td>
-
-```js
-```
-  
 </td>
 
 </tr>
