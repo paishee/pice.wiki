@@ -42,5 +42,3 @@
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/PiceCommand.__listeners) __listeners </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/PiceCommand.__executor) __executor </b>
 >> <br>
-
-<br>
