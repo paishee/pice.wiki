@@ -1,20 +1,19 @@
-the main class<br>
+the main Pice class where the commands are<br>
 type: `AeplClass`
-
 <br>
 
-| <h3> Methods </h3> | <h3> Type </h3> | <h3> Description </h3> |
-| - | - | - |
-| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.install()) install()</b> | `Function` | installs a package (sync) |
-| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.installAsync()) installAsync()</b> | `Function` | installs a package (async) |
-| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.uninstall()) uninstall()</b> | `Function` | uninstalls a package (sync) |
-| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.uninstallAsync()) uninstallAsync()</b> | `Function` | uninstalls a package (async) |
-| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.update()) update()</b> | `Function` | updates a package (sync) |
-| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.updateAsync()) updateAsync()</b> | `Function` | updates a package (async) |
-| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.npm()) npm()</b> | `Function` | runs a given npm command (sync) |
-| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.npmAsync()) npmAsync()</b> | `Function` | runs a given npm command (async) |
-| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.run()) run()</b> | `Function` | runs a given command (sync) |
-| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.runAsync()) runAsync()</b> | `Function` | runs a given command (async) |
+| <h3> Methods </h3> | <h3> Type </h3> | <h3> Sync/Async </h3> | <h3> Description </h3> |
+| - | - | - | - |
+| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.install()) install()</b> | `Function` | `Sync` | installs a package |
+| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.installAsync()) installAsync()</b> | `Function` | `Async` | installs a package |
+| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.uninstall()) uninstall()</b> | `Function` | `Sync` | uninstalls a package |
+| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.uninstallAsync()) uninstallAsync()</b> | `Function` | `Async` | uninstalls a package |
+| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.update()) update()</b> | `Function` | `Sync` | updates a package |
+| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.updateAsync()) updateAsync()</b> | `Function` | `Async` | updates a package |
+| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.npm()) npm()</b> | `Function` | `Sync` | runs a given npm command |
+| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.npmAsync()) npmAsync()</b> | `Function` | `Async`  | runs a given npm command |
+| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.run()) run()</b> | `Function` | `Sync` | runs a given command |
+| <b>[🛈](https://github.com/paishee/pice/wiki/Pice.runAsync()) runAsync()</b> | `Function` | `Async` | runs a given command |
 
 <br>
 
