@@ -14,10 +14,10 @@
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.uninstallAsync()) uninstallAsync() </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.update()) update() </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.updateAsync()) updateAsync() </b>
->> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.run()) run() </b>
->> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.runAsync()) runAsync() </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.npm()) npm() </b>
 >> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.npmAsync()) npmAsync() </b>
+>> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.run()) run() </b>
+>> - <b> [🛈](https://github.com/paishee/pice/wiki/Pice.runAsync()) runAsync() </b>
 >> <br>
 
 <br>
