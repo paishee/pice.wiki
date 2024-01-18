@@ -9,6 +9,7 @@
 
 </tr><tr><td>
 installs a given npm package
+<br><br>
 
 </td><td> 
 
