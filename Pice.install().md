@@ -1,5 +1,25 @@
-installs a given npm package<br>
+<table>
+
+<tr>
+<td>
+
+# Info
+
+></td><td>installs a given npm package</td>
+</tr>
+<tr>
+<td>
+
 type: `Function`
+
+</td><td>
+
+return: `PiceCommand`
+
+</td>
+</tr>
+
+</table>
 
 arguments:
 > - *?pkg* `String`<br>
@@ -31,6 +51,9 @@ arguments:
 <td>
   
 ```js
+const pice = require('pice');
+
+pice.install()
 ```
 
 </td>
