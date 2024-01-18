@@ -12,7 +12,7 @@ installs a given npm package
 
 </td><td> 
 
-`Function` 
+`Function` `Sync`
 
 </td><td> 
 
