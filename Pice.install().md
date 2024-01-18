@@ -64,7 +64,7 @@ installs a given npm package
 ```js
 const pice = require('pice');
 
-pice.install()
+pice.install("@stews/soup");
 ```
 
 </td>
