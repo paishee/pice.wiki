@@ -5,25 +5,29 @@
 
 ## Info:
 
-></td><td>installs a given npm package</td>
-</tr>
-<tr>
-<td>
+</td><td> Type </td><td> Return Type </td>
 
-type: `Function`
+</tr><tr><td>
+installs a given npm package
 
-</td><td>
+</td><td> 
 
-return type: `PiceCommand`
+`Function` 
 
-</td>
-</tr>
+</td><td> 
+
+`PiceCommand` 
+
+</td></tr>
 
 </table>
 
-<br>
+<table>
+<tr>
 
-arguments:
+<td>
+
+### Arguments:
 > - *?pkg* `String`<br>
 > name of the npm package you want to install<br>
 > can also put arguments in the name as well if you need to
@@ -42,6 +46,11 @@ arguments:
 >> - *noSave* `Boolean`: if it should prevent saving to dependencies ( --no-save )
 >> - *exact* `Boolean`: if saved dependencies will be configured with an exact version ( --save-exact )
 >> - *bundle* `Boolean`: if saved dependencies will also be added to your bundleDependencies ( --save-bundle )
+>> <br>
+
+<br>
+
+</table
 
 <br>
 
