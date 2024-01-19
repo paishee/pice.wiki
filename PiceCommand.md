@@ -18,6 +18,30 @@ command data created after a command is ran
 
 </table>
 
+
+<table>
+<tr>
+
+<td>
+
+### Arguments:
+> - *string* `String`<br>
+> the raw command string<br>
+
+> - *?pkg* `String`<br>
+> name of the npm package you want to install<br>
+> can also put arguments in the name as well if you need to
+
+> - *?argsList* `Object`<br>
+> the list of the command's raw arguments<br>
+
+> - *?args* `Object`<br>
+> the given arguments for the command<br>
+
+<br>
+
+</table
+
 | <h3> Properties </h3> | <h3> Type </h3> | <h3> Description </h3> |
 | - | - | - |
 | <b>[🛈](https://github.com/paishee/pice/wiki/PiceCommand.str) str</b> | `String` | a raw command string |
