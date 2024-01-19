@@ -1,6 +1,22 @@
-the main Pice class where the commands are<br>
-type: `AeplClass`
-<br>
+<table>
+
+<tr>
+<td>
+
+## Info:
+
+</td><td> Type </td>
+
+</tr><tr><td>
+the main class used for running commands
+
+</td><td> 
+
+`AeplClass`
+
+</td></tr>
+
+</table>
 
 | <h3> Methods </h3> | <h3> Type </h3> | <h3> Sync/Async </h3> | <h3> Description </h3> |
 | - | - | - | - |
