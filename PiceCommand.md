@@ -18,12 +18,6 @@ command data created after a command is ran
 
 </table>
 
-| <h3> Methods </h3> | <h3> Type </h3> | <h3> Description </h3> |
-| - | - | - |
-| <b>[🛈](https://github.com/paishee/pice/wiki/PiceCommand.then()) then()</b> | `Function` | runs after the package has been installed and automatically requires it |
-| <b>[🛈](https://github.com/paishee/pice/wiki/PiceCommand.catch()) catch()</b> | `Function` | catches errors in async |
-| <b>[🛈](https://github.com/paishee/pice/wiki/PiceCommand.finally()) finally()</b> | `Function` | last thing to run after then is finished |
-
 | <h3> Properties </h3> | <h3> Type </h3> | <h3> Description </h3> |
 | - | - | - |
 | <b>[🛈](https://github.com/paishee/pice/wiki/PiceCommand.str) str</b> | `String` | a raw command string |
