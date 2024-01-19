@@ -8,7 +8,7 @@
 </td><td> Type </td>
 
 </tr><tr><td>
-the main class used for running commands
+the main class where all the methods for running commands are stored
 
 </td><td> 
 
